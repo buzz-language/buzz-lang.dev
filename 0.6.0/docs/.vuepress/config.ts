@@ -54,8 +54,8 @@ export default defineUserConfig({
         link: "https://discord.gg/VnMdNSdpNV",
       },
       {
-        text: "Released (0.5.0)",
-        link: "https://buzz-lang.dev/0.5.0/",
+        text: "Unreleased",
+        link: "https://buzz-lang.dev/0.7.0/",
         target: "_self",
         rel: "",
       },

@@ -1,0 +1,1 @@
+const e=JSON.parse('{"key":"v-2de778aa","path":"/guide/calling-native-code.html","title":"buzz API","lang":"en-US","frontmatter":{},"headers":[],"git":{"updatedTime":null,"contributors":[]},"filePathRelative":"guide/calling-native-code.md"}');export{e as data};
